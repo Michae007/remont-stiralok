@@ -12,191 +12,715 @@
 <meta property="og:description" content="Ремонт стиральных машин на дому. Великие Луки.">
 <meta property="og:image" content="https://remont-velikie-luki.ru/master.webp">
 <meta name="twitter:card" content="summary_large_image">
+
 <style>
-:root{--blue:#0878f9;--dark:#071a2b;--ink:#10243a;--muted:#60758a;--pale:#eff7ff;--line:#dce8f2}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:var(--ink);line-height:1.6}
-a{text-decoration:none;color:inherit}
-.wrap{width:min(1120px,calc(100% - 32px));margin:auto}
-header{position:sticky;top:0;background:#fff;z-index:5;border-bottom:1px solid var(--line)}
-.head{min-height:75px;display:flex;align-items:center;justify-content:space-between;gap:15px}
-.brand{font-weight:bold;color:var(--dark)}
-.brand small{display:block;color:var(--muted);font-weight:normal}
-nav{display:flex;gap:20px;font-size:14px}
-.phone{font-weight:bold;color:var(--blue)}
-.hero{background:radial-gradient(circle at 85% 20%,#14517b,#071a2b 70%);color:white}
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center;padding:65px 0}
-.eyebrow{color:#8edcff;font-weight:bold;font-size:13px}
-h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:18px 0}
-h1 span{color:#51caff}
-.hero p{font-size:18px;color:#d0e3f2}
-.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0}
-.btn{display:inline-block;padding:14px 22px;border-radius:30px;background:var(--blue);color:white;font-weight:bold}
-.btn.light{background:white;color:var(--dark)}
-.master-area{display:flex;align-items:center;justify-content:center;position:relative;min-height:390px}
-.master-photo{display:block;width:100%;max-width:390px;height:420px;object-fit:contain;object-position:center;border-radius:22px;filter:drop-shadow(0 20px 30px #0006)}
-.note{position:absolute;background:white;color:var(--ink);padding:12px 16px;border-radius:14px;font-weight:bold;box-shadow:0 10px 25px #0003}
-.note strong{display:block;color:var(--blue);font-size:19px}
-.note.one{top:12px;right:0}
-.note.two{bottom:15px;left:0}
-.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0}
-.benefits div{padding:10px}
-section{padding:65px 0}
-.soft{background:var(--pale)}
-.kicker{color:var(--blue);font-size:13px;font-weight:bold;text-transform:uppercase}
-h2{font-size:clamp(28px,4vw,40px);line-height:1.15;margin:10px 0}
-.intro{color:var(--muted);max-width:720px}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
-.card{padding:23px;border:1px solid var(--line);border-radius:18px;background:white}
-.card h3{margin:8px 0}
-.card p{color:var(--muted);margin:0}
-.icon{font-size:27px}
-.prices{max-width:800px;margin-top:25px}
-.price{display:flex;justify-content:space-between;gap:15px;background:white;padding:15px 18px;margin:9px 0;border:1px solid var(--line);border-radius:12px}
-.price b:last-child{color:var(--blue);white-space:nowrap}
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:25px}
-.step{padding:20px;border:1px solid var(--line);border-radius:16px}
-.step b{font-size:22px;color:var(--blue)}
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin-top:25px}
-.faq article{background:white;padding:20px;border:1px solid var(--line);border-radius:15px}
-.faq p{color:var(--muted);margin-bottom:0}
-.cta{background:var(--dark);color:white;padding:32px;border-radius:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.cta p{color:#d0e3f2}
-footer{background:#061726;color:white;padding:30px 0}
-.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.foot a{color:#8edcff}
-.callbar{display:none}
-@media(max-width:800px){
-nav{display:none}
-.hero-grid{grid-template-columns:1fr;padding:40px 0}
-.master-area{min-height:330px}
-.master-photo{height:350px;max-width:320px}
-.cards{grid-template-columns:repeat(2,1fr)}
-.steps{grid-template-columns:repeat(2,1fr)}
+:root {
+  --blue: #0878f9;
+  --dark: #071a2b;
+  --ink: #10243a;
+  --muted: #60758a;
+  --pale: #eff7ff;
+  --line: #dce8f2;
 }
-@media(max-width:560px){
-.head{min-height:65px}
-.phone{font-size:13px}
-h1{font-size:39px}
-.hero p{font-size:16px}
-.actions{flex-direction:column}
-.actions .btn{text-align:center}
-.benefits{grid-template-columns:1fr;gap:5px}
-.cards,.faq,.steps{grid-template-columns:1fr}
-.price{font-size:14px}
-.cta{display:block;padding:24px}
-.cta .btn{display:block;text-align:center}
-.callbar{display:block;position:fixed;bottom:10px;left:12px;right:12px;text-align:center;background:var(--blue);color:white;padding:14px;border-radius:30px;font-weight:bold;z-index:10;box-shadow:0 5px 20px #0004}
-body{padding-bottom:70px}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.wrap {
+  width: min(1120px, calc(100% - 32px));
+  margin: auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background: #fff;
+  z-index: 5;
+  border-bottom: 1px solid var(--line);
+}
+
+.head {
+  min-height: 75px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.brand {
+  font-weight: bold;
+  color: var(--dark);
+}
+
+.brand small {
+  display: block;
+  color: var(--muted);
+  font-weight: normal;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.phone {
+  font-weight: bold;
+  color: var(--blue);
+}
+
+.hero {
+  background: radial-gradient(circle at 85% 20%, #14517b, #071a2b 70%);
+  color: white;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr .9fr;
+  gap: 35px;
+  align-items: center;
+  padding: 65px 0;
+}
+
+.eyebrow {
+  color: #8edcff;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(36px, 5vw, 58px);
+  line-height: 1.08;
+  margin: 18px 0;
+}
+
+h1 span {
+  color: #51caff;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #d0e3f2;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 25px 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 22px;
+  border-radius: 30px;
+  background: var(--blue);
+  color: white;
+  font-weight: bold;
+}
+
+.btn.light {
+  background: white;
+  color: var(--dark);
+}
+
+/* Фотография мастера — без текста поверх неё */
+.master-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 390px;
+  position: relative;
+}
+
+.master-photo {
+  display: block;
+  width: 100%;
+  max-width: 390px;
+  height: 420px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 22px;
+  filter: drop-shadow(0 20px 30px #0006);
+}
+
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 22px 0;
+}
+
+.benefits div {
+  padding: 10px;
+}
+
+section {
+  padding: 65px 0;
+}
+
+.soft {
+  background: var(--pale);
+}
+
+.kicker {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  line-height: 1.15;
+  margin: 10px 0;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 720px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.card {
+  padding: 23px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: white;
+}
+
+.card h3 {
+  margin: 8px 0;
+}
+
+.card p {
+  color: var(--muted);
+  margin: 0;
+}
+
+.icon {
+  font-size: 27px;
+}
+
+.prices {
+  max-width: 800px;
+  margin-top: 25px;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  background: white;
+  padding: 15px 18px;
+  margin: 9px 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.price b:last-child {
+  color: var(--blue);
+  white-space: nowrap;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.step {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+}
+
+.step b {
+  font-size: 22px;
+  color: var(--blue);
+}
+
+.faq {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.faq article {
+  background: white;
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+}
+
+.faq p {
+  color: var(--muted);
+  margin-bottom: 0;
+}
+
+.cta {
+  background: var(--dark);
+  color: white;
+  padding: 32px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.cta p {
+  color: #d0e3f2;
+}
+
+footer {
+  background: #061726;
+  color: white;
+  padding: 30px 0;
+}
+
+.foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.foot a {
+  color: #8edcff;
+}
+
+.callbar {
+  display: none;
+}
+
+@media(max-width: 800px) {
+  nav {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    padding: 40px 0;
+  }
+
+  .master-area {
+    min-height: 330px;
+  }
+
+  .master-photo {
+    height: 350px;
+    max-width: 320px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width: 560px) {
+  .head {
+    min-height: 65px;
+  }
+
+  .phone {
+    font-size: 13px;
+  }
+
+  h1 {
+    font-size: 39px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions .btn {
+    text-align: center;
+  }
+
+  .benefits {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .cards,
+  .faq,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .price {
+    font-size: 14px;
+  }
+
+  .cta {
+    display: block;
+    padding: 24px;
+  }
+
+  .cta .btn {
+    display: block;
+    text-align: center;
+  }
+
+  .callbar {
+    display: block;
+    position: fixed;
+    bottom: 10px;
+    left: 12px;
+    right: 12px;
+    text-align: center;
+    background: var(--blue);
+    color: white;
+    padding: 14px;
+    border-radius: 30px;
+    font-weight: bold;
+    z-index: 10;
+    box-shadow: 0 5px 20px #0004;
+  }
+
+  body {
+    padding-bottom: 70px;
+  }
 }
 </style>
 </head>
+
 <body>
+
 <header>
-<div class="wrap head">
-<a class="brand" href="/">МАСТЕР ВЛАДИМИР<small>Ремонт стиральных машин</small></a>
-<nav><a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#steps">Как работаю</a><a href="#faq">Вопросы</a></nav>
-<a class="phone" href="tel:+79517577345">+7 (951) 757-73-45</a>
-</div>
+  <div class="wrap head">
+    <a class="brand" href="/">
+      МАСТЕР ВЛАДИМИР
+      <small>Ремонт стиральных машин</small>
+    </a>
+
+    <nav>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#steps">Как работаю</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+
+    <a class="phone" href="tel:+79517577345">
+      +7 (951) 757-73-45
+    </a>
+  </div>
 </header>
+
 <main>
+
 <section class="hero">
-<div class="wrap hero-grid">
-<div>
-<div class="eyebrow">ВЫЕЗД МАСТЕРА НА ДОМ · ВЕЛИКИЕ ЛУКИ</div>
-<h1>Ремонт стиральных машин <span>в Великих Луках</span></h1>
-<p>Мастер Владимир. Диагностика, поиск неисправности, замена деталей и ремонт электронных узлов. Стоимость согласовывается до начала работ.</p>
-<div class="actions">
-<a class="btn" href="tel:+79517577345">Позвонить мастеру</a>
-<a class="btn light" href="#prices">Посмотреть цены</a>
-</div>
-<p>✓ Диагностика при ремонте · ✓ Гарантия на работы · ✓ Согласование цены заранее</p>
-</div>
-<div class="master-area">
-<img class="master-photo" src="/master.webp" alt="Мастер Владимир — ремонт стиральных машин" width="600" height="600" fetchpriority="high">
-<div class="note one"><strong>от 800 ₽</strong>Начальная стоимость работ</div>
-<div class="note two"><strong>До 12 месяцев</strong>Гарантия на работы</div>
-</div>
-</div>
+  <div class="wrap hero-grid">
+
+    <div>
+      <div class="eyebrow">
+        ВЫЕЗД МАСТЕРА НА ДОМ · ВЕЛИКИЕ ЛУКИ
+      </div>
+
+      <h1>
+        Ремонт стиральных машин
+        <span>в Великих Луках</span>
+      </h1>
+
+      <p>
+        Мастер Владимир. Диагностика, поиск неисправности,
+        замена деталей и ремонт электронных узлов.
+        Стоимость согласовывается до начала работ.
+      </p>
+
+      <div class="actions">
+        <a class="btn" href="tel:+79517577345">
+          Позвонить мастеру
+        </a>
+
+        <a class="btn light" href="#prices">
+          Посмотреть цены
+        </a>
+      </div>
+
+      <p>
+        ✓ Диагностика при ремонте ·
+        ✓ Гарантия на работы ·
+        ✓ Согласование цены заранее
+      </p>
+    </div>
+
+    <div class="master-area">
+      <img
+        class="master-photo"
+        src="/master.webp"
+        alt="Мастер Владимир — ремонт стиральных машин"
+        width="600"
+        height="600"
+        fetchpriority="high">
+    </div>
+
+  </div>
 </section>
+
 <div class="wrap benefits">
-<div><b>Ремонт на дому</b><br>Выезд по Великим Лукам.</div>
-<div><b>Сначала диагностика</b><br>Определяем причину поломки.</div>
-<div><b>Цена заранее</b><br>Согласование до начала ремонта.</div>
+  <div>
+    <b>Ремонт на дому</b><br>
+    Выезд по Великим Лукам.
+  </div>
+
+  <div>
+    <b>Сначала диагностика</b><br>
+    Определяем причину поломки.
+  </div>
+
+  <div>
+    <b>Цена заранее</b><br>
+    Согласование до начала ремонта.
+  </div>
 </div>
+
 <section id="services">
-<div class="wrap">
-<div class="kicker">Услуги</div>
-<h2>Какие неисправности устраняю</h2>
-<p class="intro">Ремонт стиральных машин разных марок. Возможность и стоимость ремонта определяются после диагностики.</p>
-<div class="cards">
-<article class="card"><div class="icon">💧</div><h3>Не сливает воду</h3><p>Проверка насоса, фильтра и сливного тракта.</p></article>
-<article class="card"><div class="icon">🔥</div><h3>Не греет воду</h3><p>Диагностика ТЭНа и датчика температуры.</p></article>
-<article class="card"><div class="icon">🔄</div><h3>Не отжимает</h3><p>Проверка двигателя, привода и системы управления.</p></article>
-<article class="card"><div class="icon">🚿</div><h3>Течёт вода</h3><p>Поиск протечки, проверка патрубков и манжеты.</p></article>
-<article class="card"><div class="icon">⚡</div><h3>Не включается</h3><p>Проверка питания и электронного модуля.</p></article>
-<article class="card"><div class="icon">🔊</div><h3>Сильно шумит</h3><p>Диагностика подшипников и амортизаторов.</p></article>
-</div>
-</div>
+  <div class="wrap">
+    <div class="kicker">Услуги</div>
+    <h2>Какие неисправности устраняю</h2>
+
+    <p class="intro">
+      Ремонт стиральных машин разных марок.
+      Возможность и стоимость ремонта определяются после диагностики.
+    </p>
+
+    <div class="cards">
+      <article class="card">
+        <div class="icon">💧</div>
+        <h3>Не сливает воду</h3>
+        <p>Проверка насоса, фильтра и сливного тракта.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🔥</div>
+        <h3>Не греет воду</h3>
+        <p>Диагностика ТЭНа и датчика температуры.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🔄</div>
+        <h3>Не отжимает</h3>
+        <p>Проверка двигателя, привода и системы управления.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🚿</div>
+        <h3>Течёт вода</h3>
+        <p>Поиск протечки, проверка патрубков и манжеты.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">⚡</div>
+        <h3>Не включается</h3>
+        <p>Проверка питания и электронного модуля.</p>
+      </article>
+
+      <article class="card">
+        <div class="icon">🔊</div>
+        <h3>Сильно шумит</h3>
+        <p>Диагностика подшипников и амортизаторов.</p>
+      </article>
+    </div>
+  </div>
 </section>
+
 <section class="soft" id="prices">
-<div class="wrap">
-<div class="kicker">Стоимость</div>
-<h2>Ориентировочные цены на ремонт</h2>
-<p class="intro">Цены указаны «от». Итоговая стоимость зависит от модели машины, сложности поломки и стоимости запчастей.</p>
-<div class="prices">
-<div class="price"><span>Диагностика при ремонте</span><b>0 ₽</b></div>
-<div class="price"><span>Устранение протечки</span><b>от 800 ₽</b></div>
-<div class="price"><span>Замена ТЭНа</span><b>от 1 500 ₽</b></div>
-<div class="price"><span>Замена сливного насоса</span><b>от 1 500 ₽</b></div>
-<div class="price"><span>Ремонт электроники</span><b>от 1 500 ₽</b></div>
-<div class="price"><span>Замена манжеты люка</span><b>от 1 800 ₽</b></div>
-<div class="price"><span>Замена подшипников</span><b>от 2 500 ₽</b></div>
-</div>
-<p>Точную стоимость мастер сообщает после диагностики и до начала ремонта.</p>
-</div>
+  <div class="wrap">
+    <div class="kicker">Стоимость</div>
+    <h2>Ориентировочные цены на ремонт</h2>
+
+    <p class="intro">
+      Цены указаны «от». Итоговая стоимость зависит от модели машины,
+      сложности поломки и стоимости запчастей.
+    </p>
+
+    <div class="prices">
+      <div class="price">
+        <span>Диагностика при ремонте</span>
+        <b>0 ₽</b>
+      </div>
+
+      <div class="price">
+        <span>Устранение протечки</span>
+        <b>от 800 ₽</b>
+      </div>
+
+      <div class="price">
+        <span>Замена ТЭНа</span>
+        <b>от 1 500 ₽</b>
+      </div>
+
+      <div class="price">
+        <span>Замена сливного насоса</span>
+        <b>от 1 500 ₽</b>
+      </div>
+
+      <div class="price">
+        <span>Ремонт электроники</span>
+        <b>от 1 500 ₽</b>
+      </div>
+
+      <div class="price">
+        <span>Замена манжеты люка</span>
+        <b>от 1 800 ₽</b>
+      </div>
+
+      <div class="price">
+        <span>Замена подшипников</span>
+        <b>от 2 500 ₽</b>
+      </div>
+    </div>
+
+    <p>
+      Точную стоимость мастер сообщает после диагностики
+      и до начала ремонта.
+    </p>
+  </div>
 </section>
+
 <section id="steps">
-<div class="wrap">
-<div class="kicker">Порядок работы</div>
-<h2>Как проходит ремонт</h2>
-<div class="steps">
-<div class="step"><b>01</b><h3>Звонок</h3><p>Вы описываете проблему и называете адрес.</p></div>
-<div class="step"><b>02</b><h3>Выезд</h3><p>Согласовываем удобное время.</p></div>
-<div class="step"><b>03</b><h3>Диагностика</h3><p>Находим причину и называем стоимость.</p></div>
-<div class="step"><b>04</b><h3>Ремонт</h3><p>Выполняем работу после согласования.</p></div>
-</div>
-</div>
+  <div class="wrap">
+    <div class="kicker">Порядок работы</div>
+    <h2>Как проходит ремонт</h2>
+
+    <div class="steps">
+      <div class="step">
+        <b>01</b>
+        <h3>Звонок</h3>
+        <p>Вы описываете проблему и называете адрес.</p>
+      </div>
+
+      <div class="step">
+        <b>02</b>
+        <h3>Выезд</h3>
+        <p>Согласовываем удобное время.</p>
+      </div>
+
+      <div class="step">
+        <b>03</b>
+        <h3>Диагностика</h3>
+        <p>Находим причину и называем стоимость.</p>
+      </div>
+
+      <div class="step">
+        <b>04</b>
+        <h3>Ремонт</h3>
+        <p>Выполняем работу после согласования.</p>
+      </div>
+    </div>
+  </div>
 </section>
+
 <section class="soft" id="faq">
-<div class="wrap">
-<div class="kicker">Ответы</div>
-<h2>Частые вопросы</h2>
-<div class="faq">
-<article><h3>Сколько стоит диагностика?</h3><p>При согласовании и выполнении ремонта диагностика бесплатна. Условия уточняются при звонке.</p></article>
-<article><h3>Когда узнаю цену?</h3><p>После диагностики и до начала ремонта.</p></article>
-<article><h3>Какая гарантия?</h3><p>До 12 месяцев на работы в зависимости от вида ремонта.</p></article>
-<article><h3>Какие марки ремонтируются?</h3><p>Bosch, LG, Samsung, Indesit, Beko, Candy, Electrolux, Ariston, Haier, Whirlpool и другие.</p></article>
-</div>
-</div>
+  <div class="wrap">
+    <div class="kicker">Ответы</div>
+    <h2>Частые вопросы</h2>
+
+    <div class="faq">
+      <article>
+        <h3>Сколько стоит диагностика?</h3>
+        <p>
+          При согласовании и выполнении ремонта диагностика бесплатна.
+          Условия уточняются при звонке.
+        </p>
+      </article>
+
+      <article>
+        <h3>Когда узнаю цену?</h3>
+        <p>После диагностики и до начала ремонта.</p>
+      </article>
+
+      <article>
+        <h3>Какая гарантия?</h3>
+        <p>До 12 месяцев на работы в зависимости от вида ремонта.</p>
+      </article>
+
+      <article>
+        <h3>Какие марки ремонтируются?</h3>
+        <p>
+          Bosch, LG, Samsung, Indesit, Beko, Candy,
+          Electrolux, Ariston, Haier, Whirlpool и другие.
+        </p>
+      </article>
+    </div>
+  </div>
 </section>
+
 <section>
-<div class="wrap">
-<div class="cta">
-<div><h2>Вызвать мастера в Великих Луках</h2><p>Позвоните и опишите неисправность.</p><b>+7 (951) 757-73-45</b></div>
-<a class="btn" href="tel:+79517577345">Позвонить сейчас</a>
-</div>
-</div>
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2>Вызвать мастера в Великих Луках</h2>
+        <p>Позвоните и опишите неисправность.</p>
+        <b>+7 (951) 757-73-45</b>
+      </div>
+
+      <a class="btn" href="tel:+79517577345">
+        Позвонить сейчас
+      </a>
+    </div>
+  </div>
 </section>
+
 </main>
+
 <footer>
-<div class="wrap foot">
-<div><b>МАСТЕР ВЛАДИМИР</b><br>Ремонт стиральных машин · Великие Луки</div>
-<div><a href="/nevel.html">Невель</a> · <a href="/krasnogorsk/">Красногорск</a></div>
-<div><a href="tel:+79517577345">+7 (951) 757-73-45</a></div>
-</div>
+  <div class="wrap foot">
+    <div>
+      <b>МАСТЕР ВЛАДИМИР</b><br>
+      Ремонт стиральных машин · Великие Луки
+    </div>
+
+    <div>
+      <a href="/nevel.html">Невель</a> ·
+      <a href="/krasnogorsk/">Красногорск</a>
+    </div>
+
+    <div>
+      <a href="tel:+79517577345">+7 (951) 757-73-45</a>
+    </div>
+  </div>
 </footer>
-<a class="callbar" href="tel:+79517577345">Позвонить мастеру · +7 (951) 757-73-45</a>
+
+<a class="callbar" href="tel:+79517577345">
+  Позвонить мастеру · +7 (951) 757-73-45
+</a>
+
 </body>
 </html>
